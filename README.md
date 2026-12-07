@@ -32,7 +32,7 @@ Você precisa do [Python](https://www.python.org/downloads/) 3.10 ou mais novo.
 1. Baixe o repositório: botão **Code → Download ZIP** (e descompacte), ou:
 
    ```
-   git clone https://github.com/heyariaz/Desafio-Trilhas-2.git
+   git clone https://github.com/Natannaels/desafio_02_trilhas_2026.git
    ```
 
 2. Abra o terminal **dentro da pasta do projeto** e instale as bibliotecas:
