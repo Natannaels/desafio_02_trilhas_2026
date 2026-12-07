@@ -25,10 +25,6 @@
 
 ## Como rodar
 
-### Só para ver
-
-Clique em `desafio02_loja_roupas.ipynb` aqui no GitHub. O notebook aparece com todas as tabelas e gráficos, sem instalar nada.
-
 ### No seu computador
 
 Você precisa do [Python](https://www.python.org/downloads/) 3.10 ou mais novo.
